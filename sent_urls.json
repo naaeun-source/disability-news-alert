@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.inthenews.co.kr/news/article.html?no=95332",
-    "https://www.sportschosun.com/life/2026-12-02/202612020100013320000598",
-    "https://www.jibs.co.kr/news/articles/articlesDetail/68159?feed=na",
-    "https://www.jejudomin.co.kr/news/articleView.html?idxno=402983",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=93044",
     "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201512.html",
     "https://www.e-science.co.kr/news/articleView.html?idxno=141271",
@@ -2999,7 +2995,11 @@
     "https://www.jibs.co.kr/news/articles/articlesDetail/68546?feed=na",
     "https://www.100ssd.co.kr/news/articleView.html?idxno=215293",
     "https://www.sisajournal.com/news/articleView.html?idxno=397270",
-    "https://weekly.hankooki.com/news/articleView.html?idxno=7198386"
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7198386",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1546847",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086634",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57420",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1434878"
   ],
   "sigs": [
     "신계용과천시장추가주택공급보다기반시설확충이우선시민뜻",
